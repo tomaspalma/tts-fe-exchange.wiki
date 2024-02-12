@@ -1,8 +1,6 @@
 Sistema de Troca de Turmas (FEUP Exchange Revamped)
 ===
 
-\tableofcontents
-
 # 0. Introdução
 
 Atualmente, o processo de troca de turmas é demasiado demorado e defeituoso porque:
