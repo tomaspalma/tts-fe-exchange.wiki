@@ -66,6 +66,15 @@ Caso não seja possível obter facilmente as turmas em que um estudante se encon
 
 ![*Mockup* da interface de trocas diretas](https://i.imgur.com/LTG9Bes.png)
 
+### 2.1.2. Possibilidade de uma ideia similar ao *marketplace* do Facebook
+
+De modo a facilitar uma troca direta entre os estudantes, uma das ideias possíveis de se poder implementar mas que ainda não carecem de uma inclusão definitiva neste projeto, seria:
+
+1. Um estudante pretende trocar de uma turma para outra ou de várias para outras.
+2. O estudante publica esse objetivo 
+3. Os outros estudantes consguem filtrar os pedidos por turma e unidade curricular
+
+
 ## 2.2 Trocas indiretas
 
 *Dentro do escopo deste projeto, as trocas indiretas serão uma funcionalidade que é importante de ser implementada mas possui uma menor prioridade do que a funcionalidade das trocas diretas.*
