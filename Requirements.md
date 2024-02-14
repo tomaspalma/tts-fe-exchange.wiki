@@ -3,7 +3,9 @@ Sistema de Troca de Turmas (FEUP Exchange Revamped)
 
 # 0. Introdução
 
-Atualmente, o processo de troca de turmas é demasiado demorado e defeituoso porque:
+Atualmente, o processo de troca de turmas sofre do problema de ser demasiado demorado e defeituoso.
+
+Isto advém-se das seguintes situações:
 
 - Foi observado que uma grande maioria das pessoas, após a alocação de turmas, começa a inundar os grupos de conversa do ano respetivo da cadeira do horário do qual pretende trocar com perguntas cujo objetivo é encontrar outra pessoa. A quantidade de perguntas pode levar a que inúmeros pedidos sejam perdidos e ter um mecanismo de trocas indiretas é uma solução para esse problema.
 
