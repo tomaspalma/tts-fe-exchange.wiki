@@ -105,8 +105,8 @@ Na deteção de ciclos, se utilizarmos uma lista de adjacências para as arestas
 
 
 ### 2.2.2. *Mockups* da interface
-![*Mockup* da interface de trocas indiretas](https://i.imgur.com/EH2JBiT.png)
 
+![*Mockup* da interface de trocas indiretas](https://i.imgur.com/ELVclqw.png)
 
 # 3. *User Stories*
 
