@@ -74,7 +74,7 @@ De modo a facilitar uma troca direta entre os estudantes, uma das ideias possív
 
 1. Um estudante pretende trocar de uma turma para outra ou de várias para outras.
 2. O estudante publica esse objetivo 
-3. Os outros estudantes consguem filtrar os pedidos por turma e unidade curricular
+3. Os outros estudantes conseguem filtrar os pedidos por turma e unidade curricular
 
 
 ## 2.2 Trocas indiretas
