@@ -125,3 +125,9 @@ Na deteção de ciclos, se utilizarmos uma lista de adjacências para as arestas
 | US09 	   | Baixa  	| Como **utilizador**, eu quero guardar as minhas escolhas para editar mais tarde |
 | US10     | Alta       | Como **sistema**, eu quero guardar as trocas confirmadas para posteriormente enviar um *.csv* formatado para a Diretora dos Sistemas de Informação |
 | US11	   | Baixa 		| Como **utilizador**, eu quero apagar as minhas escolhas selecionadas para as refazer de forma rápida |
+
+# 4. Anexos
+
+[Figma](https://www.figma.com/file/roDaEY8nX5HyGzCUTcQ9Gp/Sistema-de-Troca-de-Turmas?type=design&node-id=0%3A1&mode=design&t=Crs3d3CYBiYDHmCy-1)
+
+[Github](https://github.com/tomaspalma/tts-fe-exchange)
